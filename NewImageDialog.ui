@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>NewImageDialog</class>
+ <widget class="QDialog" name="NewImageDialog">
+  <property name="windowTitle"><string>Nova imagem</string></property>
+  <layout class="QVBoxLayout" name="vNew"><property name="leftMargin"><number>12</number></property><property name="topMargin"><number>12</number></property><property name="rightMargin"><number>12</number></property><property name="bottomMargin"><number>12</number></property><property name="spacing"><number>10</number></property><item><layout class="QGridLayout" name="fNew"><item row="0" column="0"><widget class="QLabel" name="lbl_w"><property name="text"><string>Largura:</string></property></widget></item><item row="0" column="1"><widget class="QSpinBox" name="spinW"><property name="minimum"><number>1</number></property><property name="maximum"><number>16000</number></property><property name="value"><number>1024</number></property><property name="suffix"><string> px</string></property></widget></item><item row="1" column="0"><widget class="QLabel" name="lbl_h"><property name="text"><string>Altura:</string></property></widget></item><item row="1" column="1"><widget class="QSpinBox" name="spinH"><property name="minimum"><number>1</number></property><property name="maximum"><number>16000</number></property><property name="value"><number>640</number></property><property name="suffix"><string> px</string></property></widget></item><item row="2" column="0"><widget class="QLabel" name="lbl_bg"><property name="text"><string>Fundo:</string></property></widget></item><item row="2" column="1"><widget class="QComboBox" name="comboBg"><item><property name="text"><string>Transparente</string></property></item><item><property name="text"><string>Branco</string></property></item><item><property name="text"><string>Cor 2 (secundária)</string></property></item></widget></item></layout></item><item><widget class="QDialogButtonBox" name="buttonBox"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="standardButtons"><enum>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</enum></property></widget></item></layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection><sender>buttonBox</sender><signal>accepted()</signal><receiver>NewImageDialog</receiver><slot>accept()</slot></connection>
+  <connection><sender>buttonBox</sender><signal>rejected()</signal><receiver>NewImageDialog</receiver><slot>reject()</slot></connection>
+ </connections>
+</ui>
